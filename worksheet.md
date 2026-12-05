@@ -3,7 +3,7 @@
 Name: ____________________  Partner: ____________________
 
 For each snippet:
-1. **Predict:** Write down exactly what you think will print. Don't run it yet.
+1. **Predict:** Write down exactly what you think will print. 
 2. **Discuss:** Compare with your partner. If your answers differ, explain your reasoning to each other.
 3. **Check:** Run the code. Was your prediction right? If not, write one sentence explaining why.
 
