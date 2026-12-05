@@ -5,8 +5,8 @@ In this homework, you will write a program that looks at one week of spending an
 ## Learning outcomes
 
 By completing this homework, you will be able to:
-1. **Write** a function that uses a loop to go through a list and calculate a total and an average.
-2. **Trace** through a list by index to find the largest value and the position where it appears, without using built-in functions like `max()`.
+1. Write a function that uses a loop to go through a list and calculate a total and an average.
+2. Trace through a list by index to find the largest value and the position where it appears.
 
 ## What you are given
 
@@ -60,7 +60,7 @@ This function returns the average amount spent per day.
 This function finds the largest amount in the list and which day it happened.
 
 1. Remove `pass`.
-2. Do **not** use `max()`. You need to find the largest value yourself with a loop.
+2. Do not use `max()`. You need to find the largest value yourself with a loop.
 3. Create a variable for the highest amount so far. Start it at the first amount in the list.
 4. Create a variable for the day of that amount. Start it at 1.
 5. Loop through the list. Each time you find an amount bigger than the highest so far, update both variables.
@@ -83,15 +83,5 @@ This function counts how many days the person spent more than the budget.
 3. Print the summary so it matches the example output above. Money amounts should show 2 decimal places.
 
 ---
-
-## Tips
-
-- `len(my_list)` gives the number of items in a list.
-- `for item in my_list:` gives you each value. `for i in range(len(my_list)):` gives you each position, and `my_list[i]` gets the value at that position.
-- A function can return two values: `return a, b`. Save them with `x, y = my_function()`.
-- `f"{number:.2f}"` shows a number with 2 decimal places.
-- Test your program with different budgets. With `100`, "Days over budget" should be 0. With `0`, it should be 7.
-
-## More than one way
 
 There is more than one correct way to solve this homework. For example, you can loop by value or by position in Tasks 1 and 4, and you can use a `for` loop or a `while` loop. Choose the way that makes the most sense to you, and explain it in your comments.
