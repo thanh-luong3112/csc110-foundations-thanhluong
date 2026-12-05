@@ -1,4 +1,4 @@
-# CSC110 Learning by Crafting – Thanh Luong
+# CSC110 Learning by Crafting - Thanh Luong
 
 ## Homework: Lists (Weekly Spending Tracker)
 
@@ -13,7 +13,7 @@ Students get a list of 7 numbers showing how much a person spent each day for on
 - `Luong_HW_solution.py`: example solution
 
 ### How to run
-Open `Luong_HW_solution.py` in Thonny and click **Run** (or press F5). Type a daily budget when asked, such as `15`.
+Open `Luong_HW_solution.py` in Thonny and click Run. Type a daily budget when asked, such as `15`.
 
 Or, in a terminal:
 ```
@@ -27,5 +27,5 @@ python Luong_HW_solution.py
 2. Forgetting to save a function's returned value (for example, calling `add_shipping(price)` instead of writing `price = add_shipping(price)`).
 
 ### Files
-- `activity/worksheet.md`: student worksheet
-- `activity/instructor_outline.md`: how to run the activity
+- `worksheet.md`: student worksheet
+- `instructor_outline.md`: how to run the activity
