@@ -28,8 +28,6 @@ When your program is finished and the user types `15` as the budget, it should p
 
 ```
 Enter your daily budget: $15
------ Weekly Spending Summary -----
-Enter your daily budget: $15
 Weekly Spending Summary
 Total spent: 104.0
 Average per day: 14.86
@@ -51,40 +49,36 @@ Try running your program with a few different budgets to make sure it works. The
 
 This function adds up every amount in the list and returns the total.
 
-1. Remove `pass`.
-2. Create a variable to keep a running total. Start it at 0.
-3. Use a loop to go through each amount in `spending` and add it to the total.
-4. Return the total.
+1. Create a variable to keep a running total. Start it at 0.
+2. Use a loop to go through each amount in `spending` and add it to the total.
+3. Return the total.
 
 ## Task 2: `get_average(spending)`
 
 This function returns the average amount spent per day.
 
-1. Remove `pass`.
-2. Find the total. You can call `get_total(spending)` instead of writing the loop again.
-3. Divide the total by the number of days in the list. Use `len()` so your code still works if the list has a different number of days.
-4. Return the average.
+1. Find the total. You can call `get_total(spending)` instead of writing the loop again.
+2. Divide the total by the number of days in the list. Use `len()`.
+3. Return the average.
 
 ## Task 3: `find_highest_day(spending)`
 
 This function finds the largest amount in the list and which day it happened.
 
-1. Remove `pass`.
-2. Do not use `max()`. You need to find the largest value yourself with a loop.
-3. Create a variable for the highest amount so far. Start it at the first amount in the list.
-4. Create a variable for the day of that amount. Start it at 1.
-5. Loop through the list. Each time you find an amount bigger than the highest so far, update both variables.
-6. Remember that list positions start at 0 but days start at 1. The amount at position 0 is Day 1.
-7. Return both the highest amount and its day number.
+1. Do not use `max()`. The task requires you to find the largest value yourself with a loop.
+2. Create a variable for the highest amount so far. Start it at the first amount in the list.
+3. Create a variable for the day of that amount. Start it at 1.
+4. Loop through the list. Each time you find an amount bigger than the highest so far, update both variables.
+5. Remember that list positions start at 0 but days start at 1. The amount at position 0 is Day 1.
+6. Return both the highest amount and its day number.
 
 ## Task 4: `count_over_budget(spending, budget)`
 
 This function counts how many days the person spent more than the budget.
 
-1. Remove `pass`.
-2. Create a counter that starts at 0.
-3. Loop through the list. If an amount is greater than `budget`, add 1 to the counter.
-4. Return the counter.
+1. Create a counter that starts at 0.
+2. Loop through the list. If an amount is greater than `budget`, add 1 to the counter.
+3. Return the counter.
 
 ## Task 5: `main()`
 
