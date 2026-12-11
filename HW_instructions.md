@@ -10,8 +10,8 @@ By completing this homework, you will be able to:
 
 ## What you are given
 
-Open `Luong_HW.py`. It already has:
-- The headers for the four functions you will write, plus `main()`
+Open `Thanh_HW.py`. It already has:
+- The headers for the four functions you will write, and `main()`
 - The spending list inside `main()`: `[12.50, 8.00, 23.75, 5.00, 15.25, 30.00, 9.50]`
 - The lines at the bottom that start the program
 
@@ -29,22 +29,22 @@ When your program is finished and the user types `15` as the budget, it should p
 ```
 Enter your daily budget: $15
 ----- Weekly Spending Summary -----
-Total spent: $104.00
-Average per day: $14.86
-Highest day: Day 6 ($30.00)
+Enter your daily budget: $15
+Weekly Spending Summary
+Total spent: 104.0
+Average per day: 14.86
+Highest day: Day 6 with 30.0
 Days over budget: 3
 ```
 ## Testing your code
 
-Try running your program with a few different budgets to make sure it works. The total, average, and highest day should always be the same ($104.00, $14.86, and Day 6). Only the number of days over budget should change:
+Try running your program with a few different budgets to make sure it works. The total, average, and highest day should always be the same (104.0, 14.86, and Day 6). Only the number of days over budget should change:
 
 - Budget 15: 3 days over
 - Budget 20: 2 days over
 - Budget 30: 0 days over (Day 6 is exactly $30, so it does not count as over)
 - Budget 0: 7 days over
 - Budget 100: 0 days over
-
-If you get 1 for a budget of 30, check if you used >= instead of >.
 ---
 
 ## Task 1: `get_total(spending)`
@@ -90,7 +90,7 @@ This function counts how many days the person spent more than the budget.
 
 1. Ask the user for a daily budget with `input()`, using the prompt `Enter your daily budget: $`. Convert the answer to a number with `float()`.
 2. Call each of your four functions and save what each one returns in a variable.
-3. Print the summary so it matches the example output above. Money amounts should show 2 decimal places.
+3. Print the summary so it matches the example output above. Use round(number, 2) to round the total and the average to 2 decimal places.
 
 ---
 
