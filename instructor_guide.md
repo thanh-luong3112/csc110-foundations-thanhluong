@@ -78,3 +78,14 @@ print(price)         # prints 25
 **Exit ticket answer:** The code prints `6`. `triple(4)` returns 12, but that value is never saved so it does not return. Only `triple(2)` is saved in `num`. 
 
 **Instructor:** Ask the class: "When should a function use `return` instead of `print`?" Sum up: use `return` when other code needs to save or use the value, and use `print` when you want to show it on the screen.
+---
+
+## What to look for
+
+- If a student predicts `10` twice in Prompt 1, they still think `print` gives back a value like `return` does (Mistake 1).
+- If a student predicts `10` and `None` and can explain that there is no `return`, they understand the difference.
+- If a student predicts `10` and `None` but can't explain why, they may have guessed. Ask them what is stored in `result`.
+- If a student predicts `25` in Prompt 2, they think calling a function changes the variable even when the result isn't saved (Mistake 2).
+- If a student predicts `20` and says the result was never saved, they understand correctly.
+- In Prompt 3, if a student prints the right number but still doesn't use `return` or save the value, they haven't fully fixed the mistake.
+- On the exit ticket, an answer of `12`, or `12` and `6`, shows Mistake 2 is still there. 
