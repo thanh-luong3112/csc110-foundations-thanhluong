@@ -24,9 +24,7 @@ By the end of this activity, students will be able to:
 
 ### Step 1: Introduce the activity 
 
-**Instructor:** Hand out the worksheet. Explain the routine, which contains predicting on your own first, then talking with your partner, then running the code together. Remind students not to run the code before predicting. Being wrong is fine and is useful.
-
-**Students:** Write their names and their partner's name on the worksheet.
+**Instructor:** Explain the routine, which contains predicting on your own first, then talking with your partner, then running the code together. Remind students not to run the code before predicting. Being wrong is fine and is useful.
 
 ### Step 2: Prompt 1, print vs. return 
 
@@ -77,7 +75,8 @@ print(price)         # prints 25
 
 **Exit ticket answer:** 6. triple(4) gives back 12, but nothing stores it. Thus, only triple(2) gets saved in num, so it prints 6.
 
-**Instructor:** Ask the class: "When should a function use `return` instead of `print`?" Sum up: use `return` when other code needs to save or use the value, and use `print` when you want to show it on the screen.
+**Instructor:** Ask the class: "When should a function use `return` instead of `print`?" 
+Sum up: use `return` when other code needs to save or use the value, and use `print` when you want to show it on the screen.
 ---
 
 ## What to look for
