@@ -28,5 +28,5 @@ python Thanh_HW_solution.py
 2. Forgetting to save a function's returned value (for example, calling `add_shipping(price)` instead of writing `price = add_shipping(price)`).
 
 ### Files
+- `instructor_guide.md`: learning goals, materials, steps for running the activity, and what to look for in student answers
 - `worksheet.md`: student worksheet
-- `instructor_outline.md`: how to run the activity
