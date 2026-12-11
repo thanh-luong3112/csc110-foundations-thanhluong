@@ -75,7 +75,7 @@ print(price)         # prints 25
 
 **Students:** Answer the exit ticket at the bottom of the worksheet on their own and hand it in.
 
-**Exit ticket answer:** The code prints `6`. `triple(4)` returns 12, but that value is never saved so it does not return. Only `triple(2)` is saved in `num`. 
+**Exit ticket answer:** 6. triple(4) gives back 12, but nothing stores it. Thus, only triple(2) gets saved in num, so it prints 6.
 
 **Instructor:** Ask the class: "When should a function use `return` instead of `print`?" Sum up: use `return` when other code needs to save or use the value, and use `print` when you want to show it on the screen.
 ---
