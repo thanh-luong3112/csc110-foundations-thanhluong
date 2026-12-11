@@ -34,7 +34,17 @@ Average per day: $14.86
 Highest day: Day 6 ($30.00)
 Days over budget: 3
 ```
+## Testing your code
 
+Try running your program with a few different budgets to make sure it works. The total, average, and highest day should always be the same ($104.00, $14.86, and Day 6). Only the number of days over budget should change:
+
+- Budget 15: 3 days over
+- Budget 20: 2 days over
+- Budget 30: 0 days over (Day 6 is exactly $30, so it does not count as over)
+- Budget 0: 7 days over
+- Budget 100: 0 days over
+
+If you get 1 for a budget of 30, check if you used >= instead of >.
 ---
 
 ## Task 1: `get_total(spending)`
