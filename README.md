@@ -9,15 +9,16 @@ Students get a list of 7 numbers showing how much a person spent each day for on
 2. Students will be able to **trace** through a list by index to find the largest value and the position where it appears, without using built-in functions like `max()`.
 
 ### Files
-- `Luong_HW.py`: starter code for students
-- `Luong_HW_solution.py`: example solution
-
+- `HW_instructions.md`: student instructions
+- `Thanh_HW.py`: starter code for students
+- `Thanh_HW_solution.py`: example solution
+- 
 ### How to run
-Open `Luong_HW_solution.py` in Thonny and click Run. Type a daily budget when asked, such as `15`.
+Open `Thanh_HW_solution.py` in Thonny and click Run. Type a daily budget when asked, such as `15`.
 
 Or, in a terminal:
 ```
-python Luong_HW_solution.py
+python Thanh_HW_solution.py
 ```
 
 ## In-class activity: Functions (print vs. return)
